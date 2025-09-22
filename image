@@ -1,0 +1,27 @@
+/**
+ * @name Animeska
+ * @author Xasya
+ * @version ersion
+ * @description Anime
+ * @authorLink https://dsc.bio/Xasya
+ * @authorId 629971688620163093
+*/
+@import url(https://8xs4qxklp8.execute-api.us-east-2.amazonaws.com/release/gorawgit?giturl=/puckzxz/NotAnotherAnimeTheme/master/css/scsl.css);
+:root {
+    --background-image: url(https://i.imgur.com/GhksrFI.jpg);
+    --friends-icon: url(https://i.ibb.co/3sy75hd/helltaker.png);
+    --friends-icon-position: center center;
+    --friends-icon-zoom: 210%;
+    --main-color: rgb(67, 181, 129); 
+    --main-transparency: rgba(0, 0, 0, 0.76);
+    --unread-server-animation: rainbow;
+    --hover-list-bg-color: rgba(255,255,255, .15);
+    --border-lines-color: hsla(0,0%,100%,.1);
+    --scroll-bar-color: rgba(255,255,255, .15);
+    --font-size: 16px;
+    --selected-text-voice-color: #f6f6f7;
+    --text-hover-color: #b9bbbe;
+    --voice-hover-color: #f6f6f7;
+    --unread-text-color: #dcddde;
+    --options-transparency: transparent;
+}
